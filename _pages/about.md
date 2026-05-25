@@ -21,7 +21,7 @@ redirect_from:
 
 Hello, I'm Chenyan, a third-year PhD candidate in Computer Science.
 
-I am supervised by [Prof. ZhiYong Huang](https://www.comp.nus.edu.sg/~huangzy/) and [Prof. Jin Song Dong](https://www.comp.nus.edu.sg/~dongjs/) at the Programming Languages and Software Engineering Lab (PLSE Lab) under National University of Singapore (NUS), and by with [Prof. Yun Lin](http://linyun.info/) at the CoPhi Research Group under Shanghai Jiao Tong University (SJTU).
+I am supervised by [Prof. Zhiyong Huang](https://www.comp.nus.edu.sg/~huangzy/) and [Prof. Jin Song Dong](https://www.comp.nus.edu.sg/~dongjs/) at the Programming Languages and Software Engineering Lab (PLSE Lab) under National University of Singapore (NUS), and by [Prof. Yun Lin](http://linyun.info/) at the CoPhi Research Group under Shanghai Jiao Tong University (SJTU).
 
 My research is about AI for software engineering, specifically building intelligent systems that understand and recommend code edits. I work on learning how developers edit code in project-wise contexts, and on benchmarking and optimizing systems that predict these edits. Lately, I work with large language models (LLMs) for code intelligence.
 
