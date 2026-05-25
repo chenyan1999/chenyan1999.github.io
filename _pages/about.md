@@ -18,10 +18,12 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # 👋 About me
-* Hello, I'm Chenyan!
-* I am a 3rd year PhD candidate at the National University of Singapore (NUS), Singapore. 
-* I am supervised by [Dr. ZhiYong HUANG](https://www.comp.nus.edu.sg/~huangzy/) and [Dr. Jin Song DONG](https://www.comp.nus.edu.sg/~dongjs/) at NUS [PLSE Lab](https://nus-plse.github.io/). I also collaborate closely with [Dr. Yun LIN](http://linyun.info/).
-* My research interest is machine learning, specifically AI for software engineering.
+
+Hello, I'm Chenyan, a third-year PhD candidate in Computer Science.
+
+I am supervised by [Prof. ZhiYong Huang](https://www.comp.nus.edu.sg/~huangzy/) and [Prof. Jin Song Dong](https://www.comp.nus.edu.sg/~dongjs/) at the Programming Languages and Software Engineering Lab (PLSE Lab) under National University of Singapore (NUS), and by with [Prof. Yun Lin](http://linyun.info/) at the CoPhi Research Group under Shanghai Jiao Tong University (SJTU).
+
+My research is about AI for software engineering, specifically building intelligent systems that understand and recommend code edits. I work on learning how developers edit code in project-wise contexts, and on benchmarking and optimizing systems that predict these edits. Lately, I work with large language models (LLMs) for code intelligence.
 
 <div class="internship-notice" style="background-color: #f0f7ff; border: 1.5px solid #4a90d9; border-radius: 8px; padding: 10px 16px; margin: 12px 0;">
   🔍 I am looking for <strong>internship opportunities</strong> in AI for coding starting from <strong>early 2027</strong> (outside mainland China). Feel free to <a href="mailto:chenyan@u.nus.edu">reach out</a>!
