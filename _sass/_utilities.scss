@@ -182,8 +182,8 @@ body:hover .visually-hidden button {
 /* social icons*/
 
 .social-icons {
-  .fa {
-    color: #000;
+  .fa, .fas, .fab, .far, .fal, .ai {
+    color: #000 !important;
   }
 
   .fa-behance,

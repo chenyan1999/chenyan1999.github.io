@@ -12,17 +12,20 @@ main:
   - title: "Honors and Awards"
     url: "/#-honors-and-awards"
 
-  - title: "Educations"
+  - title: "Education"
     url: "/#-educations"
 
-  # - title: "Internships"
-  #   url: "/#-internships"
+  - title: "Internship"
+    url: "/#-internship"
 
   - title: "Teaching"
     url: "/#-teaching"
 
-  - title: "Patent"
+  - title: "Patents"
     url: "/#-patent"
 
   - title: "Invited Talks"
     url: "/#-invited-talks"
+
+  - title: "CV"
+    url: "/file/ChenyanLIU_CV.pdf"

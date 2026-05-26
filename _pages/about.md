@@ -19,14 +19,14 @@ redirect_from:
 
 # 👋 About me
 
-Hello, I'm Chenyan, a third-year PhD candidate in Computer Science.
+Hello, I'm Chenyan, a third-year PhD candidate in Computer Science at the National University of Singapore (NUS). \[[CV](/file/ChenyanLIU_CV.pdf)\]
 
-I am supervised by [Prof. Zhiyong Huang](https://www.comp.nus.edu.sg/~huangzy/) and [Prof. Jin Song Dong](https://www.comp.nus.edu.sg/~dongjs/) at the Programming Languages and Software Engineering Lab (PLSE Lab) under National University of Singapore (NUS), and by [Prof. Yun Lin](http://linyun.info/) at the CoPhi Research Group under Shanghai Jiao Tong University (SJTU).
+I am supervised by [Prof. Zhiyong Huang](https://www.comp.nus.edu.sg/~huangzy/) and [Prof. Jin Song Dong](https://www.comp.nus.edu.sg/~dongjs/) at the Programming Languages and Software Engineering Lab (PLSE Lab) under NUS, and by [Prof. Yun Lin](http://linyun.info/) at the CoPhi Research Group, Shanghai Jiao Tong University (SJTU).
 
-My research is about AI for software engineering, specifically building intelligent systems that understand and recommend code edits. I work on learning how developers edit code in project-wise contexts, and on benchmarking and optimizing systems that predict these edits. Lately, I work with large language models (LLMs) for code intelligence.
+My research focuses on AI for software engineering, with an emphasis on intelligent systems for understanding, predicting, and recommending code edits. I study how developers edit code in project-specific contexts, and I build benchmarks and models that improve code editing systems. Some of my research has been integrated into ByteDance's Trae IDE.
 
 <div class="internship-notice" style="background-color: #f0f7ff; border: 1.5px solid #4a90d9; border-radius: 8px; padding: 10px 16px; margin: 12px 0;">
-  🔍 I am looking for <strong>internship opportunities</strong> in AI for coding starting from <strong>early 2027</strong> (outside mainland China). Feel free to <a href="mailto:chenyan@u.nus.edu">reach out</a>!
+  🔍 I am looking for <strong>internship opportunities</strong> in AI for coding starting from <strong>early 2027</strong> (in Singapore or internationally). Feel free to <a href="mailto:chenyan@u.nus.edu">reach out</a>!
 </div>
 
 # 🔥 News
@@ -89,8 +89,7 @@ html[data-theme="dark"] #pub-switch span.pub-active { background:#555; color:#ee
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ISSTA'24</div><img src='images/ISSTA24.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
--	**Liu C**<sup>#</sup>, Cai Y<sup>#</sup>, Lin Y<sup>*</sup>, Huang Y, Pei Y, Jiang B, Yang P, Dong JS, Mei H. CoEdPilot: Recommending Code Edits with Learned Prior Edit Relevance, Project-wise Awareness, and Interactive Nature[C]//Proceedings of the 33rd ACM SIG-
-SOFT International Symposium on Software Testing and Analysis. 2024: 466-478
+-	**Liu C**<sup>#</sup>, Cai Y<sup>#</sup>, Lin Y<sup>*</sup>, Huang Y, Pei Y, Jiang B, Yang P, Dong JS, Mei H. CoEdPilot: Recommending Code Edits with Learned Prior Edit Relevance, Project-wise Awareness, and Interactive Nature[C]//Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis. 2024: 466-478
 <a href='https://sites.google.com/view/coedpilot/home'><i class="fa fa-home"></i>[Homepage]</a>
 <a href='https://arxiv.org/pdf/2408.01733'><i class="fa fa-file-pdf"></i>[PDF]</a>
 <a href='https://github.com/code-philia/CoEdPilot'><i class="fab fa-github"></i>[GitHub]</a>
@@ -133,17 +132,19 @@ function togglePubs(showAll) {
 }
 </script>
 
-# 📖 Educations
+# 📖 Education
 - *2023.08 - Present*, Ph.D. in Computer Science, National University of Singapore (NUS).
 - *2021.08 - 2023.03*, M.S. in Computer Science, National University of Singapore (NUS).
 - *2017.09 - 2021.06*, B.S. in Computer Science, Huazhong University of Science and Technology (HUST).
 
-# 👨‍💻 Internships
-- *2025.01 - 2025.08*, Trae, ByteDance, Shenzhen, China.
+# 👨‍💻 Internship
+- *2025.02 - 2025.10*, **Large Language Model Algorithm Intern**, Trae, ByteDance, Shenzhen, China.
+  - Integrated LSP capabilities from the research prototype (ASE 2025) into Trae Cue's production pipeline.
+  - Proposed the mental-flow concept for modeling developer coding behavior; implemented the core algorithm for consolidating fragmented edit logs into coherent, low-noise edit sequences, helping Trae Cue Pro land the mental-flow idea in production, and completed the EditFlow paper (OOPSLA 2026) during the internship.
 
 # 🎖 Honors and Awards
 - *2025.12* Research Achievement Award, NUS.
-- *2024.11* 3rd/74 in Prototype System Competition for Software Research Achievements, China Computer Federation (CCF).
+- *2024.11* Second prize (ranked $3_{rd}$ out of 74 teams) in Prototype System Competition for Software Research Achievements, China Computer Federation (CCF).
 - *2024.08* Research Achievement Award, NUS.
 - *2021.06* Outstanding Undergraduate Student, HUST.
 
@@ -152,7 +153,7 @@ function togglePubs(showAll) {
 - *2024 Fall*, Teaching Assistant, CS5228 Knowledge Discovery and Data Mining, NUS.
 - *2024 Spring*, Teaching Assistant, CS4248 Natural Language Processing, NUS.
 
-# 🏷 Patent
+# 🏷 Patents
 - *2025.08* Method, System, Apparatus, and Computer-Readable Storage Medium for Constructing Code Editing Datasets. China Invention Patent, Publication No. CN121070316A
 - *2025.08* Method, System, Apparatus, and Computer-Readable Storage Medium for Determining Code Editing Recommendations. China Invention Patent, Publication No. CN121029146A.
 - *2024.05* Method, System, Apparatus, and Computer-Readable Storage Medium for Code Editing. China Invention Patent, Publication No. CN119088381A.
