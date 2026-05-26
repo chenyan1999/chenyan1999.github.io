@@ -44,9 +44,8 @@ if (speechSynthesis.onvoiceschanged !== undefined) {
   }
 
   function updateIcon(theme) {
-    btn.innerHTML = theme === 'dark'
-      ? '<i class="fas fa-sun"></i>'
-      : '<i class="fas fa-moon"></i>';
+    var icon = document.getElementById('theme-icon');
+    if (icon) icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
   }
 
   // Set initial icon

@@ -117,28 +117,126 @@ h1:before, .anchor:before {
   position: relative;
 }
 
-// Shrink the nav to leave room for the toggle button on the right
+// Shrink the nav to leave room for the CV link and toggle button on the right
 .greedy-nav {
-  margin-right: 2.5rem;
+  margin-right: 5rem;
 }
 
-#theme-toggle {
+#nav-actions {
   position: absolute;
   right: 0;
   top: 50%;
   transform: translateY(-50%);
-  background: none;
-  border: none;
-  cursor: pointer;
-  font-size: 1.1em;
-  padding: 0.3em 0.4em;
-  color: $masthead-link-color;
-  line-height: 1;
-  outline: none;
-  opacity: 0.8;
+  display: flex;
+  align-items: center;
+  gap: 0.1rem;
   z-index: 25;
+}
+
+#cv-link {
+  display: inline-flex;
+  align-items: center;
+  color: $masthead-link-color;
+  text-decoration: none;
+  padding: 0.3em 0.4em;
+  opacity: 0.8;
+  line-height: 1;
+  position: relative;
+
+  i { font-size: 1.1em; }
+  span {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.55em;
+    font-family: $sans-serif-narrow;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
 
   &:hover { opacity: 1; }
+
+  &::after {
+    content: 'Download CV';
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.75);
+    color: #fff;
+    font-size: 0.72em;
+    font-family: $sans-serif-narrow;
+    white-space: nowrap;
+    padding: 3px 8px;
+    border-radius: 4px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.15s;
+  }
+
+  &:hover::after { opacity: 1; }
+}
+
+#theme-toggle-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3em 0.4em;
+  opacity: 0.8;
+  line-height: 1;
+  cursor: pointer;
+
+  i { font-size: 1.1em; }
+
+  &:hover { opacity: 1; }
+
+  .toggle-label {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.55em;
+    font-family: $sans-serif-narrow;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+    color: $masthead-link-color;
+    pointer-events: none;
+  }
+
+  &::after {
+    content: 'Toggle light/dark theme';
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.75);
+    color: #fff;
+    font-size: 0.72em;
+    font-family: $sans-serif-narrow;
+    white-space: nowrap;
+    padding: 3px 8px;
+    border-radius: 4px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.15s;
+  }
+
+  &:hover::after { opacity: 1; }
+}
+
+#theme-toggle {
+  position: absolute;
+  inset: 0;
+  background: none;
+  border: none;
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+  outline: none;
+  opacity: 0;
 }
 
 /* ==========================================================================
@@ -165,6 +263,8 @@ html[data-theme="dark"] {
   }
 
   #theme-toggle { color: #d0d0d0; }
+  #theme-toggle-wrap .toggle-label { color: #d0d0d0; }
+  #cv-link { color: #d0d0d0; }
 
   .sidebar {
     .author__name { color: #e0e0e0; }
