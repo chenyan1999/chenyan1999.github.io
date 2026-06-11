@@ -30,6 +30,7 @@ My research focuses on AI for software engineering, with an emphasis on intellig
 </div>
 
 # 🔥 News
+- *2026.04*: &nbsp; 🎉🎉 Our paper *IssueExec: A Test-Driven Approach for Localizing Software Engineering Issues* has been accepted by ISSTA'26.
 - *2026.02*: &nbsp; 🎉🎉 Our paper *EditFlow: Benchmarking and Optimizing Code Edit Recommendation Systems via Reconstruction of Developer Flows* has been accepted by OOPSLA'26.
 - *2025.09*: &nbsp; 🎉🎉 Our paper *Learning Project-wise Subsequent Code Edits via Interleaving Neural-based Induction and Tool-based Deduction* has been accepted by ASE'25.
 - *2024.12*: &nbsp; 🎉🎉 I passed the qualifying examination.
@@ -56,12 +57,19 @@ html[data-theme="dark"] #pub-switch span.pub-active { background:#555; color:#ee
 
 <div class="non-first-author" style="display:none">
 <ul>
-<li>Liu J, Lin Y<sup>*</sup>, <strong>Liu C</strong>, Qian Y, Liu Y, Chang J, Zhang W, Huang L. IssueExec: A Test-Driven Approach for Localizing Software Engineering Issues[C]//Proceedings of the 2026 ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA). ACM, 2026.</li>
 <li>Qi B, Lin Y<sup>*</sup>, Weng X, Huang Y, <strong>Liu C</strong>, Sun H, Jin Z, Dong JS. Generating Project-Specific Test Cases with Requirement Validation Intention[C]//Proceedings of the 2026 ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA). ACM, 2026.
 <a href='https://arxiv.org/pdf/2507.20619'><i class="fa fa-file-pdf"></i>[PDF]</a></li>
 <li>Qi B, Lin Y<sup>*</sup>, Weng X, <strong>Liu C</strong>, Sun H, Fraser G, Dong JS. Generalizing Test Cases for Comprehensive Test Scenario Coverage[C]//FSE 2026-2026 ACM International Conference on the Foundations of Software Engineering. ACM, 2026.
 <a href='https://arxiv.org/pdf/2604.21771'><i class="fa fa-file-pdf"></i>[PDF]</a></li>
 </ul>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ISSTA'26</div><img src='images/ISSTA26.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+-	Liu J<sup>#</sup>, **Liu C**<sup>#</sup>, Lin Y<sup>*</sup>, Qian Y, Liu Y, Chang J, Zhang W, Huang L. IssueExec: A Test-Driven Approach for Localizing Software Engineering Issues[C]//Proceedings of the 2026 ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA). ACM, 2026.
+
+</div>
 </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">OOPSLA'26</div><img src='images/OOPSLA26.png' alt="sym" width="100%"></div></div>
