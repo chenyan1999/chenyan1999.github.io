@@ -59,6 +59,13 @@
             max-width: 400px;
             box-shadow: 3px 3px 6px #888;
             object-fit: cover;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        &:hover img {
+            position: relative;
+            transform: scale(1.50);
+            box-shadow: 5px 5px 12px #888;
+            z-index: 2;
         }
     }
     
@@ -321,6 +328,7 @@ html[data-theme="dark"] {
   .paper-box {
     border-bottom-color: #3e3e3e;
     .paper-box-image img { box-shadow: 3px 3px 6px #111; }
+    .paper-box-image:hover img { box-shadow: 5px 5px 12px #111; }
   }
 
   .page__footer {
