@@ -148,15 +148,15 @@ function togglePubs(showAll) {
 - *2024.08* Research Achievement Award, NUS.
 - *2021.06* Outstanding Undergraduate Student, HUST.
 
-# 👨‍🏫 Teaching
-- *2026 Spring*, Teaching Assistant, CS4211 Formal Methods for Software Engineering, NUS.
-- *2024 Fall*, Teaching Assistant, CS5228 Knowledge Discovery and Data Mining, NUS.
-- *2024 Spring*, Teaching Assistant, CS4248 Natural Language Processing, NUS.
-
 # 🏷 Patents
 - *2025.08* Method, System, Apparatus, and Computer-Readable Storage Medium for Constructing Code Editing Datasets. China Invention Patent, Publication No. CN121070316A
 - *2025.08* Method, System, Apparatus, and Computer-Readable Storage Medium for Determining Code Editing Recommendations. China Invention Patent, Publication No. CN121029146A.
 - *2024.05* Method, System, Apparatus, and Computer-Readable Storage Medium for Code Editing. China Invention Patent, Publication No. CN119088381A.
+
+# 👨‍🏫 Teaching
+- *2026 Spring*, Teaching Assistant, CS4211 Formal Methods for Software Engineering, NUS.
+- *2024 Fall*, Teaching Assistant, CS5228 Knowledge Discovery and Data Mining, NUS.
+- *2024 Spring*, Teaching Assistant, CS4248 Natural Language Processing, NUS.
 
 # 💬 Invited Talks
 - *2024.12*, Workshop on LLM-based Code Agent, International Conference on Distributed Artificial Intelligence, Singapore.

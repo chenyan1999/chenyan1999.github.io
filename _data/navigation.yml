@@ -9,20 +9,20 @@ main:
   - title: "Publications"
     url: "/#-publications"
 
-  - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
-
   - title: "Education"
-    url: "/#-educations"
+    url: "/#-education"
 
   - title: "Internship"
     url: "/#-internship"
 
+  - title: "Honors"
+    url: "/#-honors-and-awards"
+
+  - title: "Patents"
+    url: "/#-patents"
+
   - title: "Teaching"
     url: "/#-teaching"
 
-  - title: "Patents"
-    url: "/#-patent"
-
-  - title: "Invited Talks"
+  - title: "Talks"
     url: "/#-invited-talks"
