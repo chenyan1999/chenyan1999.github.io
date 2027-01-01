@@ -19,20 +19,20 @@ redirect_from:
 
 # 👋 About me
 
-Hello, I'm Chenyan, a third-year PhD candidate in Computer Science at the National University of Singapore (NUS). \[[CV](/file/ChenyanLIU_CV.pdf)\]
+Hello, I'm Chenyan, a final-year PhD candidate in Computer Science at the National University of Singapore (NUS). \[[CV](/file/ChenyanLIU_CV.pdf)\]
 
 I am supervised by [Prof. Zhiyong Huang](https://www.comp.nus.edu.sg/~huangzy/) and [Prof. Jin Song Dong](https://www.comp.nus.edu.sg/~dongjs/) at the Programming Languages and Software Engineering Lab (PLSE Lab) under NUS, and by [Prof. Yun Lin](http://linyun.info/) at the CoPhi Research Group, Shanghai Jiao Tong University (SJTU).
 
-My research focuses on AI for software engineering, with an emphasis on intelligent systems for understanding, predicting, and recommending code edits. I study how developers edit code in project-specific contexts, and I build benchmarks and models that improve code editing systems. Some of my research has been integrated into ByteDance's Trae IDE.
+My research focuses on large language models (LLMs) for software engineering, covering **data construction**, **model training**, and **evaluation**. I construct high-quality training data from real-world software development, train models that understand and assist developers, and build benchmarks that evaluate how well these models work in realistic development workflows. Some of my research has been integrated into ByteDance's Trae IDE.
 
 <div class="internship-notice" style="background-color: #f0f7ff; border: 1.5px solid #4a90d9; border-radius: 8px; padding: 10px 16px; margin: 12px 0;">
-  🔍 I am looking for <strong>internship opportunities</strong> in AI for coding starting from <strong>early 2027</strong> (in Singapore or internationally). Feel free to <a href="mailto:chenyan@u.nus.edu">reach out</a>!
+  🔍 I am looking for <strong>full-time research and industry opportunities</strong>, such as Research Scientist, Applied Scientist, or LLM Algorithm Engineer roles (in Singapore or internationally). Feel free to <a href="mailto:chenyan@u.nus.edu">reach out</a>!
 </div>
 
 # 🔥 News
+- *2026.12*: &nbsp; 🎉🎉 I received the NUS Research Achievement Award for the third time.
 - *2026.02*: &nbsp; 🎉🎉 Our paper *EditFlow: Benchmarking and Optimizing Code Edit Recommendation Systems via Reconstruction of Developer Flows* has been accepted by OOPSLA'26.
 - *2025.09*: &nbsp; 🎉🎉 Our paper *Learning Project-wise Subsequent Code Edits via Interleaving Neural-based Induction and Tool-based Deduction* has been accepted by ASE'25.
-- *2024.12*: &nbsp; 🎉🎉 I passed the qualifying examination.
 - *2024.03*: &nbsp; 🎉🎉 Our paper *CoEdPilot: Recommending Code Edits with Learned Prior Edit Relevance, Project-wise Awareness, and Interactive Nature* has been accepted by ISSTA'24.
 
 <style>
@@ -134,8 +134,8 @@ function togglePubs(showAll) {
 </script>
 
 # 📖 Education
-- *2023.08 - Present*, Ph.D. in Computer Science, National University of Singapore (NUS).
-- *2021.08 - 2023.03*, M.S. in Computer Science, National University of Singapore (NUS).
+- *2023.08 - 2027.06 (expected)*, Ph.D. in Computer Science, National University of Singapore (NUS).
+- *2021.08 - 2023.03*, Master of Computing, National University of Singapore (NUS).
 - *2017.09 - 2021.06*, B.S. in Computer Science, Huazhong University of Science and Technology (HUST).
 
 # 👨‍💻 Internship
@@ -144,13 +144,14 @@ function togglePubs(showAll) {
   - Proposed the mental-flow concept for modeling developer coding behavior; implemented the core algorithm for consolidating fragmented edit logs into coherent, low-noise edit sequences, helping Trae Cue Pro land the mental-flow idea in production, and completed the EditFlow paper (OOPSLA 2026) during the internship.
 
 # 🎖 Honors and Awards
-- *2025.12* Research Achievement Award, NUS.
-- *2024.11* Second prize (ranked $3_{rd}$ out of 74 teams) in Prototype System Competition for Software Research Achievements, China Computer Federation (CCF).
+- *2026.12* Research Achievement Award, NUS (third time).
+- *2025.12* Research Achievement Award, NUS (second time).
+- *2024.11* Second prize (ranked 3<sup>rd</sup> out of 74 teams) in Prototype System Competition for Software Research Achievements, China Computer Federation (CCF).
 - *2024.08* Research Achievement Award, NUS.
 - *2021.06* Outstanding Undergraduate Student, HUST.
 
 # 🏷 Patents
-- *2025.08* Method, System, Apparatus, and Computer-Readable Storage Medium for Constructing Code Editing Datasets. China Invention Patent, Publication No. CN121070316A
+- *2025.08* Method, System, Apparatus, and Computer-Readable Storage Medium for Constructing Code Editing Datasets. China Invention Patent, Publication No. CN121070316A.
 - *2025.08* Method, System, Apparatus, and Computer-Readable Storage Medium for Determining Code Editing Recommendations. China Invention Patent, Publication No. CN121029146A.
 - *2024.05* Method, System, Apparatus, and Computer-Readable Storage Medium for Code Editing. China Invention Patent, Publication No. CN119088381A.
 
